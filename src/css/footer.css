@@ -1,5 +1,23 @@
 footer {
   min-height: 30rem;
   background-color: #292929;
-  border: 1px solid white;
+  border: 5px solid white;
+}
+.email-reg {
+  border: 3px solid yellow;
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+}
+.stay-connected {
+  border: 1.5px solid green;
+}
+.footer-reg {
+  border: 1.5px solid green;
+}
+
+@media only screen and (max-width: 1000px) {
+  .email-reg {
+    flex-direction: column;
+  }
 }

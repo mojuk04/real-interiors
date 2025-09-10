@@ -12,22 +12,18 @@ const Nav = () => {
         <ul className="nav-list">
           <li>
             <Link to="/" className="react-link">
-              <a href="#" className="nav-link">
-                Home
-              </a>
+              Home
             </Link>
           </li>
           <li>
             <Link to="/about" className="react-link">
-              <a href="#" className="nav-link">
-                About us
-              </a>
+              About us
             </Link>
           </li>
           <li className>
-            <a href="#services" className="nav-link">
+            <Link to="/services" className="react-link">
               Services
-            </a>
+            </Link>
           </li>
           <li className>
             <a href="#" className="nav-link">

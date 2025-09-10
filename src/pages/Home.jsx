@@ -4,23 +4,22 @@ import image from "../../public/images/realmaax.jpg";
 const Home = () => {
   return (
     <section className="home-page">
-      <div className="landing">
-        <div className="landing-content">
-          <h1 className="intro-header">Real Maax Properties</h1>
+      <article className="intro">
+        <div className="intro-ctn">
+          <h1 className="intro-h">Real Maax Properties</h1>
           <p className="intro-p">
-            The Future of Estate and Property Management
+            The Future of Estate and Property Management.
           </p>
         </div>
-      </div>
-      <article className="details">
-        <p>
-          In a short period of time
+      </article>
+
+      <article className="abt">
+        <p className="abt-p">
+          At Real Maax we pride in successful completion of projects <br />
+          We do not just
           <br />
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat ea
-          facilis cupiditate assumenda soluta expedita consequuntur dolore quis
-          odio magni labore libero molestias consectetur molestiae at totam, non
-          exercitationem eaque Lorem ipsum dolor sit amet consectetur
-          adipisicing elit.
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis,
+          eos?
         </p>
 
         <div className="achievement">

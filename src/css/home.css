@@ -1,0 +1,87 @@
+* {
+  font-family: karla;
+  color: #fceee0;
+}
+
+.landing {
+  height: 87.5vh;
+  background-image: linear-gradient(rgba(0, 39, 51, 0.623), rgba(0, 0, 0, 0.5)),
+    url(/public/images/realmaax.jpg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+.landing-content {
+  margin: auto;
+  width: 80vw;
+  min-height: 10rem;
+  text-align: center;
+}
+.intro-header {
+  font-size: 5rem;
+}
+.intro-p,
+.details p {
+  font-size: 2rem;
+}
+
+/* details styles */
+.details {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  background: #4b3827;
+  text-align: center;
+}
+.achievement {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem;
+}
+.achievement div {
+  padding: 2rem;
+  background-color: #9696961f;
+  border-radius: 0.25rem;
+  text-align: center;
+  width: 15rem;
+}
+.achievement h2 {
+  font-size: 2rem;
+}
+
+/* mini projects */
+.mini-projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 1rem;
+}
+.mini-projects div {
+  background-image: url(../../public/images/realmaax.jpg);
+  background-position: center;
+  background-size: cover;
+  width: 25rem;
+  min-height: 20rem;
+  transition: transform 0.5s;
+}
+
+.mini-projects div:hover {
+  transform: scale(1.05);
+}
+
+@media only screen and (max-width: 1000px) {
+  .intro-header {
+    font-size: 2rem;
+  }
+  .intro-p {
+    font-size: 1.25rem;
+  }
+  .landing {
+    border: 1px solid red;
+    height: 50vh;
+  }
+}

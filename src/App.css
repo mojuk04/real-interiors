@@ -1,0 +1,16 @@
+/* #root {
+  border: 1px solid chocolate; 
+  min-height: 100rem;
+} */
+.back-to-top {
+  color: white;
+  position: fixed;
+  bottom: 10px;
+  left: 96vw;
+  background-color: white;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+Link {
+  text-decoration: none;
+}

@@ -1,23 +1,87 @@
 footer {
-  min-height: 30rem;
-  background-color: #292929;
-  border: 5px solid white;
+  background-color: #4b3827;
+  text-align: center;
+  padding: 0.25rem;
 }
 .email-reg {
-  border: 3px solid yellow;
   display: flex;
-  gap: 2rem;
-  padding: 1rem;
+  justify-content: space-evenly;
+  align-items: center;
+  min-height: 15rem;
+  padding-top: 1rem;
 }
+
 .stay-connected {
-  border: 1.5px solid green;
+  text-align: left;
+  padding: 0 1.5rem;
+  h3 {
+    font-size: 2.5rem;
+  }
+  p {
+    font-size: 1.75rem;
+  }
 }
+
 .footer-reg {
-  border: 1.5px solid green;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  form {
+    padding: 0.25rem;
+    display: flex;
+    border: 1px solid yellow;
+  }
+  input {
+    min-height: 4rem;
+    width: 20rem;
+    padding: 1rem;
+    border-radius: 0.25rem;
+    border: none;
+    color: black;
+  }
+  button {
+    min-height: 4rem;
+    width: fit-content;
+    color: #77461d;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-left: 0.5rem;
+    border-radius: 0.25rem;
+    border: none;
+  }
+}
+.quick-links {
+  border: 2px solid greenyellow;
+  min-height: 10rem;
 }
 
 @media only screen and (max-width: 1000px) {
   .email-reg {
     flex-direction: column;
+    .stay-connected {
+      text-align: center;
+      h3 {
+        font-size: 2rem;
+      }
+      p {
+        font-size: 1.2rem;
+      }
+    }
+  }
+  .footer-reg {
+    form {
+      flex-direction: column;
+      max-width: 100vw;
+      justify-content: center;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    button {
+      width: 20rem;
+      margin: 0;
+    }
   }
 }

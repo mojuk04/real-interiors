@@ -1,4 +1,48 @@
 .services {
-  border: 1px solid white;
-  min-height: 87.5vh;
+  min-height: 40rem;
+}
+
+.section-intro {
+  background-image: linear-gradient(#4b382798, #502a088a),
+    url(/public/images/realmaax.jpg);
+  background-position: center;
+  background-size: cover;
+  min-height: 20rem;
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+  h2 {
+    font-size: 5rem;
+  }
+}
+
+.our-services {
+  border: 2px solid greenyellow;
+  min-height: 40rem;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  div {
+    border: 0.05px solid grey;
+    width: 27rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    h4 {
+      font-size: 1.5rem;
+    }
+    p {
+      font-size: 1.25rem;
+    }
+    button {
+      width: 8rem;
+      min-height: 2.5rem;
+      border-radius: 0.5rem;
+      border: none;
+      color: black;
+    }
+  }
 }

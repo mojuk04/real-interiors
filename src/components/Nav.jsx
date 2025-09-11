@@ -3,6 +3,10 @@ import "../css/nav.css";
 import { Link } from "react-router-dom";
 
 const Nav = () => {
+  const handleCall = (e) => {
+    e.preventDefault();
+    alert("book a call");
+  };
   return (
     <nav>
       <div>
@@ -38,8 +42,10 @@ const Nav = () => {
         </ul>
       </div>
       <div>
-        <a href="#">
-          <button className="nav-btn">Book a free Call</button>
+        <a href="">
+          <button onClick={handleCall} className="nav-btn">
+            Book a free Call
+          </button>
         </a>
       </div>
     </nav>

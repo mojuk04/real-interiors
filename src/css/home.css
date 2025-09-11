@@ -4,7 +4,12 @@
 }
 .intro {
   height: 87.5vh;
-  background-image: linear-gradient(rgba(0, 39, 51, 0.5), rgba(0, 0, 0, 0.5)),
+  background-image: linear-gradient(
+      rgba(0, 39, 51, 0.753),
+      rgba(44, 44, 44, 0.651)
+    ),
+    url(/public/images/realmaax.jpg);
+  background-image: linear-gradient(#4b382798, #502a088a),
     url(/public/images/realmaax.jpg);
   background-position: center;
   background-size: cover;
@@ -17,25 +22,72 @@
 .intro-h {
   font-size: 5rem;
 }
-.intro-p,
-.details p {
+.intro-p {
   font-size: 2rem;
 }
+
 .abt {
+  * {
+    color: white;
+  }
+  padding: 1rem;
+  background-color: rgb(44, 44, 44);
+  background-color: #77461d;
   display: flex;
-  flex-direction: column;
-  padding: 3rem;
-  background: #4b3827;
-  text-align: center;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+
+  .abt-text {
+    padding-top: 0.5rem;
+    text-align: justify;
+    transition: 0.5s;
+  }
+  .abt-text:hover {
+    padding: 1.5rem;
+    h2 {
+      border-bottom: 1px solid wheat;
+      width: fit-content;
+      margin: auto;
+    }
+    p {
+      font-size: 1.2rem;
+    }
+  }
+
+  div {
+    max-width: 35rem;
+    overflow: hidden;
+    border-radius: 1rem;
+
+    img {
+      width: 100%;
+      transition: 0.5s;
+    }
+    img:hover {
+      transform: scale(1.1);
+      filter: brightness(0.75);
+    }
+
+    h2 {
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    p {
+      margin: 1rem 0.5rem;
+      font-size: 1.2rem;
+    }
+  }
 }
-.abt-p {
-  font-size: 1.5rem;
-}
+
 .achievement {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
   margin: 1rem auto;
+  justify-content: center;
 }
 .achievement div {
   padding: 2rem;
@@ -47,31 +99,24 @@
 .achievement h2 {
   font-size: 2rem;
 }
-/* mini projects */
-.mini-projects {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: center;
-  padding: 1rem;
-}
-.mini-projects div {
-  background-image: url(../../public/images/realmaax.jpg);
-  background-position: center;
-  background-size: cover;
-  width: 25rem;
-  min-height: 20rem;
-  transition: transform 0.5s;
-}
 
 @media only screen and (max-width: 1000px) {
   .intro-h {
     font-size: 2rem;
   }
   .intro-p {
-    font-size: 1.25rem;
+    font-size: 1.5rem;
   }
   .intro {
-    height: 60vh;
+    height: 80vh;
+  }
+
+  .abt {
+    .abt-img {
+      display: none;
+    }
+    .abt-text {
+      max-width: 90vw;
+    }
   }
 }

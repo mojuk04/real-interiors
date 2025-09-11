@@ -23,6 +23,7 @@ function App() {
           Top
         </a>
         <Footer />
+        {/* <div style={{ border: "1px solid red", minHeight: "40rem" }}></div> */}
       </div>
     </Router>
   );

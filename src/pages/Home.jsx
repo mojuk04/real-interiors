@@ -31,20 +31,16 @@ const Home = () => {
         <div className="abt-text">
           <h2>Let us help you</h2>
           <p>
-            At Real Maax, we know the hassle involved in getting your apartment,
-            our pride is in the completion of projects and we believe in the
-            every project is unique and has their specific purposes
+            The next step with us is the right step, we know the hassle involved
+            in getting or setting up your apartment, our pride is in successful
+            projects and we believe in the every project is unique and has their
+            specific purposes
           </p>
           <p>
-            The best real estate decisions start here. The right property choice
-            is more than just an investment; it’s a strategic move to build
-            lasting wealth. Every decision counts, and with our expertise
-            guiding you, your success is inevitable.
-            {/* At MKH Properties Limited,
-            we don’t just develop real estate we create opportunities that span
-            continents. Explore our estates, join our journey, and invest in a
-            future rooted in Nigeria’s vibrant market. Your story starts here. */}
+            The next step is the right step, at Real Maax properties, your needs
+            are seen as unique to just you and we provide unique solutions.
           </p>
+          <button className="abt-btn">Book a free consultation today</button>
         </div>
       </article>
 

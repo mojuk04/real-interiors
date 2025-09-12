@@ -4,20 +4,14 @@
 }
 .intro {
   height: 87.5vh;
-  background-image: linear-gradient(
-      rgba(0, 39, 51, 0.753),
-      rgba(44, 44, 44, 0.651)
-    ),
-    url(/public/images/realmaax.jpg);
-  background-image: linear-gradient(#4b382798, #502a088a),
+  background-image: linear-gradient(#020202ab, #020202ab),
     url(/public/images/realmaax.jpg);
   background-position: center;
   background-size: cover;
   display: flex;
-}
-.intro-ctn {
-  margin: auto;
+  align-items: center;
   text-align: center;
+  justify-content: center;
 }
 .intro-h {
   font-size: 5rem;
@@ -27,12 +21,10 @@
 }
 
 .abt {
-  * {
-    color: white;
-  }
   padding: 1rem;
   background-color: rgb(44, 44, 44);
   background-color: #77461d;
+  background-color: #4e3e31;
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
@@ -41,26 +33,14 @@
 
   .abt-text {
     padding-top: 0.5rem;
-    text-align: justify;
+    text-align: left;
     transition: 0.5s;
-  }
-  .abt-text:hover {
-    padding: 1.5rem;
-    h2 {
-      border-bottom: 1px solid wheat;
-      width: fit-content;
-      margin: auto;
-    }
-    p {
-      font-size: 1.2rem;
-    }
   }
 
   div {
-    max-width: 35rem;
+    max-width: 32rem;
     overflow: hidden;
     border-radius: 1rem;
-
     img {
       width: 100%;
       transition: 0.5s;
@@ -71,33 +51,20 @@
     }
 
     h2 {
+      text-align: justify;
       font-size: 2rem;
-      text-align: center;
     }
 
     p {
-      margin: 1rem 0.5rem;
+      margin: 1rem 0rem;
+      text-align: justify;
       font-size: 1.2rem;
     }
-  }
-}
 
-.achievement {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin: 1rem auto;
-  justify-content: center;
-}
-.achievement div {
-  padding: 2rem;
-  background-color: #251d1dc0;
-  border-radius: 0.25rem;
-  text-align: center;
-  width: 12.5rem;
-}
-.achievement h2 {
-  font-size: 2rem;
+    .abt-btn {
+      font-size: 1.1rem;
+    }
+  }
 }
 
 @media only screen and (max-width: 1000px) {

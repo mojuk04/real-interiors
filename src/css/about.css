@@ -1,4 +1,90 @@
-.about-page {
-  border: 2px solid white;
-  min-height: 100vh;
+.about-intro {
+  /* background-image: linear-gradient(#4b382798, #502a088a),
+    url(/public/images/realmaax.jpg); */
+  background-image: linear-gradient(#020202ab, #020202ab),
+    url(/public/images/realmaax.jpg);
+  background-position: center;
+  background-size: cover;
+  min-height: 25rem;
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+  h2 {
+    font-size: 3.5rem;
+  }
+}
+.history {
+  min-height: 20rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #4e3e31;
+  h2 {
+    font-size: 2.5rem;
+  }
+  p {
+    font-size: 1.25rem;
+    max-width: 40rem;
+    line-height: 2rem;
+  }
+  .abt-img {
+    overflow: hidden;
+    width: 35rem;
+  }
+  img {
+    width: 35rem;
+    border-radius: 1rem;
+    transition: 0.5s;
+  }
+  img:hover {
+    transform: scale(1.09);
+  }
+}
+.mgt-ctn {
+  background-color: #4e3e31;
+  border: 1px solid whitesmoke;
+  padding-bottom: 1rem;
+  h2 {
+    padding: 2rem 3rem;
+    font-size: 2rem;
+  }
+}
+.management {
+  min-height: 30rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+.management-card {
+  padding: 0.5rem;
+  border: 2px solid #b9a899;
+  h3 {
+    font-size: 1.75rem;
+  }
+  p {
+    font-size: 1.25rem;
+  }
+  img {
+    width: 25em;
+    filter: blur(0.1rem);
+    transition: 0.5s;
+  }
+  img:hover {
+    filter: blur(0);
+  }
+}
+@media only screen and (max-width: 1000px) {
+  .history {
+    flex-direction: column;
+    img {
+      display: none;
+    }
+  }
+  .management-card {
+    img {
+      width: 22rem;
+    }
+  }
 }

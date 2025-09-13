@@ -1,0 +1,42 @@
+@media only screen and (max-width: 1000px) {
+  .hamburger-menu {
+    display: block;
+    height: 2rem;
+    display: flex;
+  }
+  svg {
+    height: 2rem;
+  }
+  .hamburger-menu button,
+  .hamburger-menu button:hover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    color: #093d85ce;
+    background: none;
+    border: none;
+  }
+  .mobile-links {
+    position: fixed;
+    width: 99.8vw;
+    top: 9vh;
+    left: 0;
+    background-color: #d1d1cf;
+    background-color: #4b3827;
+  }
+  .mobile-links li {
+    width: 100vw;
+    margin: 1rem 0;
+    list-style: none;
+    padding: 0.25rem;
+    text-align: right;
+    padding-right: 1rem;
+    border-top: 2px solid #093d85;
+    border-top: 2px solid #a4aebd;
+  }
+  .mobile-links a {
+    color: #093d85;
+    text-decoration: none;
+  }
+}

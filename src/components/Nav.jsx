@@ -1,6 +1,7 @@
 import React from "react";
 import "../css/nav.css";
 import { Link } from "react-router-dom";
+import Hamburger from "../components/Hamburger";
 
 const Nav = () => {
   const handleCall = (e) => {
@@ -12,6 +13,7 @@ const Nav = () => {
       <div>
         <img src="logo" alt="our logo" />
       </div>
+
       <div className="nav-links">
         <ul className="nav-list">
           <li>
@@ -48,6 +50,7 @@ const Nav = () => {
           </button>
         </a>
       </div>
+      <Hamburger />
     </nav>
   );
 };

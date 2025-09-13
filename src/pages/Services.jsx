@@ -1,6 +1,7 @@
 import React from "react";
 import "../css/services.css";
 import image from "../../public/images/realmaax.jpg";
+import ServiceCard from "../components/ServiceCard";
 
 const Services = () => {
   return (
@@ -9,36 +10,10 @@ const Services = () => {
         <h2>Our services</h2>
       </article>
       <article className="our-services">
-        <div>
-          <img src={image} alt="" style={{ width: "100%" }} />
-          <h4>Home Renovations</h4>
-          <p>Location</p>
-          <button>See more</button>
-        </div>
-        <div>
-          <img src={image} alt="" style={{ width: "100%" }} />
-          <h4>Home Renovations</h4>
-          <p>Location</p>
-          <button>See more</button>
-        </div>
-        <div>
-          <img src={image} alt="" style={{ width: "100%" }} />
-          <h4>Home Renovations</h4>
-          <p>Location</p>
-          <button>See more</button>
-        </div>
-        <div>
-          <img src={image} alt="" style={{ width: "100%" }} />
-          <h4>Home Renovations</h4>
-          <p>Location</p>
-          <button>See more</button>
-        </div>
-        <div>
-          <img src={image} alt="" style={{ width: "100%" }} />
-          <h4>Home Renovations</h4>
-          <p>Location</p>
-          <button>See more</button>
-        </div>
+        <ServiceCard />
+        <ServiceCard />
+        <ServiceCard />
+        <ServiceCard />
       </article>
     </section>
   );

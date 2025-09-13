@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "../css/about.css";
 import image from "../../public/images/realmaax.jpg";
+import Mgt from "../components/Mgt";
 
 function Home() {
   return (
@@ -27,9 +28,7 @@ function Home() {
             excepturi dolorem veniam inventore possimus debitis, voluptatibus
             provident quasi velit neque. Facere repudiandae alias ad delectus
             repellat pariatur consequatur nisi harum, aliquam, libero voluptatum
-            impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Cupiditate repellendus quis ducimus et minus aspernatur dolore!
-            Eveniet molestiae placeat ad.
+            impedit.
           </p>
         </div>
         <div className="abt-img">
@@ -64,29 +63,15 @@ function Home() {
           <img src={image} alt="" />
         </div>
       </article>
+
       <article className="mgt-ctn">
         <h2>Our Management</h2>
         <div className="management">
-          <div className="management-card">
-            <img src={image} alt="" />
-            <h3>Lorem IPSUM</h3>
-            <p>Founder</p>
-          </div>
-          <div className="management-card">
-            <img src={image} alt="" />
-            <h3>Lorem IPSUM</h3>
-            <p>Founder</p>
-          </div>
-          <div className="management-card">
-            <img src={image} alt="" />
-            <h3>Lorem IPSUM</h3>
-            <p>Founder</p>
-          </div>
-          <div className="management-card">
-            <img src={image} alt="" />
-            <h3>Lorem IPSUM</h3>
-            <p>Founder</p>
-          </div>
+          <Mgt name="Chief Lorem IPSUM" role="Executive Director" />
+          <Mgt name="Chief Lorem IPSUM" role="Executive Director" />
+          <Mgt name="Chief Lorem IPSUM" role="Executive Director" />
+          <Mgt name="Chief Lorem IPSUM" role="Executive Director" />
+          <Mgt name="Chief Lorem IPSUM" role="Executive Director" />
         </div>
       </article>
     </section>

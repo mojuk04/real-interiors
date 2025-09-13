@@ -1,0 +1,33 @@
+.management-card {
+  padding: 0.5rem;
+  border: 2px solid #b9a899;
+  h3 {
+    font-size: 1.75rem;
+  }
+  p {
+    font-size: 1.25rem;
+  }
+  img {
+    width: 25em;
+    filter: blur(0.05rem);
+    transition: 0.5s;
+  }
+  img:hover {
+    filter: blur(0);
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .management-card {
+    max-width: 90vw;
+    margin: 0 auto;
+    img {
+      /* width: 22rem; */
+      width: 100%;
+      filter: blur(0rem);
+    }
+    h3 {
+      font-size: 1.75rem;
+    }
+  }
+}

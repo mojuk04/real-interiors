@@ -2,6 +2,8 @@ import React from "react";
 import "../css/home.css";
 import image from "../../public/images/realmaax.jpg";
 import abtImg from "../../public/images/realmaax.jpg";
+import Footer from "../components/Footer";
+
 const Home = () => {
   return (
     <section className="home-page">
@@ -47,6 +49,7 @@ const Home = () => {
       <section className="mini-projects">
         <div></div>
       </section>
+      <Footer />
     </section>
   );
 };

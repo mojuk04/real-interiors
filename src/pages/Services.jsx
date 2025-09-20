@@ -2,6 +2,7 @@ import React from "react";
 import "../css/services.css";
 import image from "../../public/images/realmaax.jpg";
 import ServiceCard from "../components/ServiceCard";
+import Footer from "../components/Footer";
 
 const Services = () => {
   return (
@@ -15,6 +16,7 @@ const Services = () => {
         <ServiceCard />
         <ServiceCard />
       </article>
+      <Footer />
     </section>
   );
 };

@@ -43,9 +43,21 @@ footer {
 }
 
 .quick-links {
-  border: 2px solid greenyellow;
   min-height: 1rem;
 }
+.icons-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  width: fit-content;
+  margin: auto;
+}
+.fa-brands {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+
 
 @media only screen and (max-width: 1000px) {
   .stay-connected {

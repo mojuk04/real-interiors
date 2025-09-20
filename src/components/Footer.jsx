@@ -24,7 +24,18 @@ const Footer = () => {
         {/* </div> */}
       </article>
 
-      <article className="quick-links"></article>
+      <article className="quick-links">
+        <div className="icons-container">
+          <a href="https://www.instagram.com">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="https://whatsapp.com">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+      </article>
       <p> &copy; Real Maax Properties All rights reserved 2025</p>
     </footer>
   );

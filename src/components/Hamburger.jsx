@@ -42,19 +42,27 @@ export const MobileNav = () => {
 
       {isMenuOpen ? (
         <section className="mobile-links">
-          <ul>
-            <a href="#">
-              <li>Home</li>
-            </a>
-            <a href="#about-morsk">
-              <li>About Morsk</li>
-            </a>
-            <a href="#projects">
-              <li>Projects</li>
-            </a>
-            <a href="#contact">
-              <li>Contact</li>
-            </a>
+          <ul className="hamburger-nav-list">
+            <li>
+              <Link to="/" className="react-link">
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link to="/about" className="react-link">
+                About us
+              </Link>
+            </li>
+            <li className>
+              <Link to="/services" className="react-link">
+                Services
+              </Link>
+            </li>
+            <li className>
+              <a href="#contact" className="nav-link">
+                Contact
+              </a>
+            </li>
           </ul>
         </section>
       ) : undefined}

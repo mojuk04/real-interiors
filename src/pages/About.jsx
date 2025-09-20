@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import "../css/about.css";
 import image from "../../public/images/realmaax.jpg";
 import Mgt from "../components/Mgt";
+import Footer from "../components/Footer";
 
 function Home() {
   return (
@@ -74,6 +75,7 @@ function Home() {
           <Mgt name="Chief Lorem IPSUM" role="Executive Director" />
         </div>
       </article>
+      <Footer />
     </section>
   );
 }

@@ -2,6 +2,7 @@ import React from "react";
 import "../css/nav.css";
 import { Link } from "react-router-dom";
 import Hamburger from "../components/Hamburger";
+import logo from "/images/realmaaxlogo.png"
 
 const Nav = () => {
   const handleCall = (e) => {
@@ -11,7 +12,7 @@ const Nav = () => {
   return (
     <nav>
       <div>
-        <img src="logo" alt="our logo" />
+        <img src={logo} alt="our logo" style={{width:"50px"}} />
       </div>
 
       <div className="nav-links">
@@ -31,15 +32,11 @@ const Nav = () => {
               Services
             </Link>
           </li>
-          <li className>
-            <a href="#" className="nav-link">
-              Why choose us
-            </a>
-          </li>
-          <li className>
-            <a href="#contact" className="nav-link">
-              Contact
-            </a>
+
+          <li>
+            <Link to="/contact" className="react-link">
+              Contact us
+            </Link>
           </li>
         </ul>
       </div>
